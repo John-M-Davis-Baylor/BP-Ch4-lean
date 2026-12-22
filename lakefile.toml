@@ -13,7 +13,7 @@ maxSynthPendingDepth = 3
 # Chapter 4 builds on both (the Leibniz rule, Theorem 1.117, is in BPCh3).
 [[require]]
 name = "BPCh3"
-git = "https://github.com/texasautiger/BP-Ch3-lean.git"
+git = "https://github.com/John-M-Davis-Baylor/BP-Ch3-lean.git"
 rev = "557b1a853c9e2218aa4f3a477a93e4bfc8b659ff"
 
 [[lean_lib]]
